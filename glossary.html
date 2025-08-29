@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Food Glossary - Malaysian Food Haven</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container my-5">
+        <button class="btn btn-secondary mb-4" onclick="history.back()">← Go Back</button>
+        <h1 class="text-center mb-4">Food Glossary</h1>
+        <p class="text-center lead">Confused by some of the terms? Here's a handy guide to Malaysian food vocabulary.
+        </p>
+
+        <div class="mb-4">
+            <input type="text" id="glossary-search" class="form-control" placeholder="Type to filter terms...">
+        </div>
+
+        <div class="accordion" id="glossaryAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne">
+                        <strong>Sambal</strong>
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#glossaryAccordion">
+                    <div class="accordion-body">
+                        A spicy chili paste or sauce, typically made from a mixture of chili peppers, shrimp paste,
+                        garlic, ginger, shallots, and lime juice. It's the cornerstone of many Malaysian dishes.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo">
+                        <strong>Roti Canai</strong>
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#glossaryAccordion">
+                    <div class="accordion-body">
+                        A type of Indian-influenced flatbread found in Malaysia. It's crispy on the outside, soft on the
+                        inside, and traditionally served with dhal (lentil curry).
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree">
+                        <strong>Teh Tarik</strong>
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#glossaryAccordion">
+                    <div class="accordion-body">
+                        Literally "pulled tea," this is Malaysia's national drink. It's a hot milk tea beverage made
+                        from black tea and condensed milk, which is poured back and forth between two vessels to create
+                        a frothy top.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

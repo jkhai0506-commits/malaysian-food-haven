@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Festivals & Food - Malaysian Food Haven</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container my-5">
+        <button class="btn btn-secondary mb-4" onclick="history.back()">← Go Back</button>
+        <h1 class="text-center mb-4">Festivals & Food</h1>
+        <p class="text-center lead">In Malaysia, every celebration has its own special dishes. Discover the foods that
+            light up our festivals.</p>
+
+        <div class="row mt-4">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="images/hari-raya.jpg" class="card-img-top" alt="Hari Raya food">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Hari Raya Aidilfitri</h5>
+                        <p class="card-text">Marking the end of Ramadan, this festival features delicious foods like
+                            Rendang, Ketupat, and various sweet kuih.</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#festivalModal"
+                            data-title="Hari Raya Aidilfitri" data-img="images/hari-raya.jpg"
+                            data-body="Rendang, a slow-cooked spicy meat dish, and Ketupat, woven palm leaf packets filled with rice, are iconic dishes. Families also prepare an array of colourful 'kuih' (bite-sized sweets).">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="images/cny.jpg" class="card-img-top" alt="Chinese New Year food">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Chinese New Year</h5>
+                        <p class="card-text">A time for family feasts. Look for Yee Sang for prosperity, pineapple
+                            tarts, and Bak Kwa (barbecued pork).</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#festivalModal"
+                            data-title="Chinese New Year" data-img="images/cny.jpg"
+                            data-body="The tossing of 'Yee Sang' is a raw fish salad ritual believed to bring good luck. Bak Kwa, a sweet and savoury jerky, is a popular snack sold at bustling street-side stalls during this period.">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="images/deepavali.jpg" class="card-img-top" alt="Deepavali food">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Deepavali</h5>
+                        <p class="card-text">The Festival of Lights is celebrated with colourful and sweet snacks,
+                            especially Murukku and various Indian sweets.</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#festivalModal"
+                            data-title="Deepavali" data-img="images/deepavali.jpg"
+                            data-body="Murukku, a crunchy snack made from rice and lentil flour, is a must-have. Open houses will also feature a stunning array of Indian sweets like Laddu, Jalebi, and Barfi, each with unique flavours and textures.">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="festivalModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="festivalModalTitle">Festival Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="festivalModalImage" src="" class="img-fluid mb-3" alt="Festival Image">
+                    <p id="festivalModalBody"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

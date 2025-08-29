@@ -1,0 +1,380 @@
+/* Import new, elegant fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;700;900&display=swap');
+
+/* --------------------------------------------------
+   Base Styles - A Modern, High-Class Foundation
+   -------------------------------------------------- */
+body {
+    background-color: #121212; /* A deep, elegant dark background */
+    color: #e0e0e0;
+    font-family: 'Lora', serif; /* An elegant serif font for readability */
+}
+
+/* --------------------------------------------------
+   Navigation Bar - Sleek and Modern
+   -------------------------------------------------- */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.4) !important; /* Semi-transparent for a modern look */
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* --------------------------------------------------
+   Homepage Hero Section - Dynamic & Engaging
+   -------------------------------------------------- */
+.hero-section-video {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-section-video video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    filter: brightness(0.4); /* Darken video for text readability */
+}
+
+.hero-text-container {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.hero-text-container h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900; /* Bolder for impact */
+    font-size: 4rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* --------------------------------------------------
+   Dish of the Day Section - Professional Layout
+   -------------------------------------------------- */
+.dish-of-the-day-section {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: #aaa;
+    margin-bottom: 4rem;
+}
+
+.dish-details {
+    text-align: left;
+    padding-left: 3rem;
+}
+
+.dish-details h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #D4AF37; /* A sophisticated gold accent */
+}
+
+.dish-details p {
+    font-size: 1.2rem;
+}
+
+/* --------------------------------------------------
+   General Component Styling - Cards, Buttons, etc.
+   -------------------------------------------------- */
+.card {
+    background-color: rgba(30, 30, 30, 0.8);
+    border: 1px solid #444;
+    border-radius: 15px; /* Softer corners */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #121212;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px; /* Modern pill-shaped buttons */
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #b89b2e;
+    border-color: #b89b2e;
+    transform: scale(1.05); /* Subtle interactive effect */
+}
+
+.btn-favourite {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #121212;
+}
+
+/* --------------------------------------------------
+   Explore Page Card Styles - Improved Readability
+   -------------------------------------------------- */
+.explore-card .card-title {
+    color: #D4AF37; /* Use the gold accent color for titles */
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.explore-card .card-text {
+    color: #ffffff; /* Make the body text pure white for clarity */
+    font-size: 1.1rem;
+}
+
+.explore-card .btn-secondary {
+    background-color: #495057;
+    border-color: #495057;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.explore-card .btn-secondary:hover {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    transform: scale(1.05);
+}
+
+/* --------------------------------------------------
+   General Card Text Styles - Improved Readability
+   -------------------------------------------------- */
+.card .card-title {
+    color: #D4AF37; /* Gold accent for all card titles */
+    font-weight: 700;
+}
+
+.card .card-text {
+    color: #e0e0e0; /* A brighter, light grey for readability */
+}
+
+/* --------------------------------------------------
+   Contact Page - Social Media Icons
+   -------------------------------------------------- */
+.social-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.social-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 50px;
+    background-color: #D4AF37;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #343a40;
+    color: #fff;
+    font-size: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.social-icon:hover {
+    background-color: #D4AF37;
+    color: #121212;
+    transform: scale(1.1);
+}
+
+/* --------------------------------------------------
+   Footer
+   -------------------------------------------------- */
+footer {
+    background-color: #000;
+    color: #aaa;
+    padding: 20px 0;
+    text-align: center;
+}
+/* --------------------------------------------------
+   About Page - Enhanced Sections
+   -------------------------------------------------- */
+
+/* --- Upgraded Team Section --- */
+.team-card {
+    background-color: rgba(40, 40, 40, 0.8);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #444;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.team-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #D4AF37; /* Gold border */
+    margin-bottom: 1rem;
+}
+
+.team-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.team-role {
+    color: #D4AF37; /* Gold accent for the role */
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* --- Technology Showcase --- */
+.tech-showcase {
+    text-align: center;
+}
+
+.tech-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.tech-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.2rem;
+    color: #aaa;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.tech-icon:hover {
+    color: #D4AF37;
+    transform: scale(1.1);
+}
+
+.tech-icon i {
+    font-size: 4rem; /* Larger icons */
+    margin-bottom: 0.5rem;
+}
+
+/* --- Project Timeline --- */
+.project-timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline {
+    list-style: none;
+    padding: 20px 0;
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    background-color: #444;
+    margin-left: -1.5px;
+}
+
+.timeline li {
+    padding: 20px 40px;
+    position: relative;
+    width: 50%;
+}
+
+.timeline li::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: -12.5px;
+    background-color: #121212;
+    border: 4px solid #D4AF37;
+    top: 30px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline li:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.timeline li:nth-child(even) {
+    left: 50%;
+    text-align: left;
+}
+
+.timeline li:nth-child(odd)::after {
+    right: -12.5px;
+}
+
+.timeline li:nth-child(even)::after {
+    left: -12.5px;
+}
+
+.timeline h5 {
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+}
